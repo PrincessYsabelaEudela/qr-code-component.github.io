@@ -43,6 +43,7 @@ body {
   text-align: center;
   border-radius: 20px;
   gap: 24px;
+  box-shadow: 0px 24px 24px hsl(0, 0, 0, 4.77);
 }
 
 img {
